@@ -1,0 +1,31 @@
+build/
+output/
+data/
+models/
+docs/doxygen/
+
+# CMake / IDE
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.sln
+*.vcxproj*
+*.filters
+*.user
+*.dir/
+*.tlog
+*.log
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

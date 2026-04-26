@@ -1,0 +1,10 @@
+PROJECT_NAME           = RealCarADASMonitor
+PROJECT_BRIEF          = "OBD + ONNX + DMS integrated monitor"
+OUTPUT_DIRECTORY       = docs/doxygen
+INPUT                  = src README.md
+FILE_PATTERNS          = *.h *.md
+RECURSIVE              = NO
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+USE_MDFILE_AS_MAINPAGE = README.md
